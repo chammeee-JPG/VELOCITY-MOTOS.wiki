@@ -1,2 +1,4 @@
-![Logo](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/th5xamgrr6se0x5ro4g6.png)
+![Logo](
+![Logotipo marca personal minimalista moderno tipográfico con iniciales banco y negro (1)](https://github.com/user-attachments/assets/c43f0c11-db4c-439d-b293-12fb61a4caf3)
+)
 
