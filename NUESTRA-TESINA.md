@@ -9,5 +9,10 @@ https://kawasaki.ar/ Con esta página web la tomaremos como ejemplo para desarro
 Aplicaciones o sitios web que podrían ayudarnos con algunos códigos o dudas que surjan durante el desarrollo de la tesis:
 https://getbootstrap.com/
 
+**¿QUIENES SOMOS?**
+Velocity Motos es una concesionaria dedicada a la venta, asesoramiento y mantenimiento de motocicletas. Nacimos con la pasión por los motores y el deseo de brindar una experiencia única a nuestros clientes.
+
+Nos impulsa el rugido del motor y el deseo de que cada cliente encuentre su moto ideal.
+
 
 
