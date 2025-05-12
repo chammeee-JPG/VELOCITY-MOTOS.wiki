@@ -13,6 +13,10 @@ https://getbootstrap.com/
 **¿QUIENES SOMOS?**
 Velocity Motos es una concesionaria dedicada a la venta, asesoramiento y mantenimiento de motocicletas. Nacimos con la pasión por los motores y el deseo de brindar una experiencia única a nuestros clientes.
 
+**INTEGRANTES**
+richRF07
+chzmmee-JGP
+
 
 Nos impulsa el rugido del motor y el deseo de que cada cliente encuentre su moto ideal.
 
