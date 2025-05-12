@@ -4,7 +4,8 @@
 Desde la Materia de App Móviles, Nuestro grupo  compuesto por (Chammella Ignacio y Francisco Nuñez),tenemos pensado crear la página web de Velocity Motos([Linea de motos](https://kawasaki.ar/)) enfocándonos en la parte de Login, Dandole mas estilo, más centrada en el usuario.
 
 
-https://kawasaki.ar/ Con esta página web la tomaremos como ejemplo para desarrollar nuestra Tesis. 
+[https://kawasaki.ar/](https://kawasaki.ar/).
+ Con esta página web la tomaremos como ejemplo para desarrollar nuestra Tesis. 
 
 Aplicaciones o sitios web que podrían ayudarnos con algunos códigos o dudas que surjan durante el desarrollo de la tesis:
 https://getbootstrap.com/
